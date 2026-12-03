@@ -22,7 +22,7 @@
   },
   "devDependencies": {
     "@personax/sdk": "workspace:*",
-    "@types/node": "^22.15.0",
+    "@types/node": "^22.20.7",
     "typescript": "^5.8.3",
     "vitest": "^4.1.11"
   }
